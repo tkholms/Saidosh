@@ -6,7 +6,7 @@ import { audio } from "@/lib/audio";
 import { img } from "@/lib/content";
 import { mascot } from "@/lib/mascotBus";
 
-export const MASCOT_NAME: Record<CharacterId, string> = { saidosh: "Саидош", lola: "Лола", robik: "Робик" };
+export const MASCOT_NAME: Record<CharacterId, string> = { saidosh: "Барсик", lola: "Лола", robik: "Робик" };
 
 /**
  * Live 3D mascot. three.js is loaded on demand; until it is ready, and on devices

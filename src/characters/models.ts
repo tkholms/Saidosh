@@ -55,7 +55,7 @@ function mouthParts(y: number, z: number, w: number, parent: THREE.Group) {
   return { smile, mouth };
 }
 
-/* ---------- Саидош: снежный барс ---------- */
+/* ---------- Барсик: снежный барс (id "saidosh" is kept so saved progress still works) ---------- */
 function saidosh(): Rig {
   const fur = clay("#c3cfe6"), cream = clay("#fbfcff"), spot = clay("#5b678c"), pink = clay("#ff9fb0"), paw = clay("#f4f7fd");
   const orange = clay("#ff8a1f", { roughness: 0.6 });
