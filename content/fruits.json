@@ -1,0 +1,232 @@
+[
+ {
+  "id": "apple",
+  "name": "Яблоко",
+  "accent": "Я́блоко",
+  "image": "1f34e",
+  "group": "fruits",
+  "description": "Яблоко растёт на дереве. Хрум-хрум!",
+  "question": "Где яблоко?",
+  "color": "red"
+ },
+ {
+  "id": "banana",
+  "name": "Банан",
+  "accent": "Бана́н",
+  "image": "1f34c",
+  "group": "fruits",
+  "description": "Банан сладкий и мягкий.",
+  "question": "Где банан?",
+  "color": "yellow"
+ },
+ {
+  "id": "orange",
+  "name": "Апельсин",
+  "accent": "Апельси́н",
+  "image": "1f34a",
+  "group": "fruits",
+  "description": "Апельсин сочный и оранжевый.",
+  "question": "Где апельсин?",
+  "color": "orange"
+ },
+ {
+  "id": "pear",
+  "name": "Груша",
+  "accent": "Гру́ша",
+  "image": "1f350",
+  "group": "fruits",
+  "description": "Груша сладкая и сочная.",
+  "question": "Где груша?",
+  "color": "green"
+ },
+ {
+  "id": "strawberry",
+  "name": "Клубника",
+  "accent": "Клубни́ка",
+  "image": "1f353",
+  "group": "fruits",
+  "description": "Клубника сладкая и красная.",
+  "question": "Где клубника?",
+  "color": "red"
+ },
+ {
+  "id": "watermelon",
+  "name": "Арбуз",
+  "accent": "Арбу́з",
+  "image": "1f349",
+  "group": "fruits",
+  "description": "Арбуз большой, а внутри красный.",
+  "question": "Где арбуз?",
+  "color": "red"
+ },
+ {
+  "id": "grape",
+  "name": "Виноград",
+  "accent": "Виногра́д",
+  "image": "1f347",
+  "group": "fruits",
+  "description": "Виноград растёт гроздьями.",
+  "question": "Где виноград?",
+  "color": "purple"
+ },
+ {
+  "id": "peach",
+  "name": "Персик",
+  "accent": "Пе́рсик",
+  "image": "1f351",
+  "group": "fruits",
+  "description": "Персик мягкий и пушистый.",
+  "question": "Где персик?",
+  "color": "orange"
+ },
+ {
+  "id": "cherry",
+  "name": "Вишня",
+  "accent": "Ви́шня",
+  "image": "1f352",
+  "group": "fruits",
+  "description": "У вишни внутри косточка.",
+  "question": "Где вишня?",
+  "color": "red"
+ },
+ {
+  "id": "pineapple",
+  "name": "Ананас",
+  "accent": "Анана́с",
+  "image": "1f34d",
+  "group": "fruits",
+  "description": "У ананаса зелёный хвостик.",
+  "question": "Где ананас?",
+  "color": "yellow"
+ },
+ {
+  "id": "kiwi",
+  "name": "Киви",
+  "accent": "Ки́ви",
+  "image": "1f95d",
+  "group": "fruits",
+  "description": "Киви внутри зелёный.",
+  "question": "Где киви?",
+  "color": "green"
+ },
+ {
+  "id": "lemon",
+  "name": "Лимон",
+  "accent": "Лимо́н",
+  "image": "1f34b",
+  "group": "fruits",
+  "description": "Лимон жёлтый и кислый.",
+  "question": "Где лимон?",
+  "color": "yellow"
+ },
+ {
+  "id": "mango",
+  "name": "Манго",
+  "accent": "Ма́нго",
+  "image": "1f96d",
+  "group": "fruits",
+  "description": "Манго сладкое и ароматное.",
+  "question": "Где манго?",
+  "color": "orange"
+ },
+ {
+  "id": "melon",
+  "name": "Дыня",
+  "accent": "Ды́ня",
+  "image": "1f348",
+  "group": "fruits",
+  "description": "Дыня большая и сладкая.",
+  "question": "Где дыня?",
+  "color": "green"
+ },
+ {
+  "id": "blueberry",
+  "name": "Черника",
+  "accent": "Черни́ка",
+  "image": "1fad0",
+  "group": "fruits",
+  "description": "Черника растёт в лесу.",
+  "question": "Где черника?",
+  "color": "blue"
+ },
+ {
+  "id": "coconut",
+  "name": "Кокос",
+  "accent": "Коко́с",
+  "image": "1f965",
+  "group": "fruits",
+  "description": "Кокос твёрдый, а внутри белый.",
+  "question": "Где кокос?",
+  "color": "brown"
+ },
+ {
+  "id": "pomegranate",
+  "name": "Гранат",
+  "accent": "Грана́т",
+  "image": "r",
+  "group": "fruits",
+  "description": "В гранате много красных зёрнышек.",
+  "question": "Где гранат?",
+  "color": "red"
+ },
+ {
+  "id": "apricot",
+  "name": "Абрикос",
+  "accent": "Абрико́с",
+  "image": "r",
+  "group": "fruits",
+  "description": "Абрикос маленький и сладкий.",
+  "question": "Где абрикос?",
+  "color": "orange"
+ },
+ {
+  "id": "plum",
+  "name": "Слива",
+  "accent": "Сли́ва",
+  "image": "r",
+  "group": "fruits",
+  "description": "Слива фиолетовая и гладкая.",
+  "question": "Где слива?",
+  "color": "purple"
+ },
+ {
+  "id": "persimmon",
+  "name": "Хурма",
+  "accent": "Хурма́",
+  "image": "r",
+  "group": "fruits",
+  "description": "Хурма созревает осенью.",
+  "question": "Где хурма?",
+  "color": "orange"
+ },
+ {
+  "id": "fig",
+  "name": "Инжир",
+  "accent": "Инжи́р",
+  "image": "r",
+  "group": "fruits",
+  "description": "Инжир мягкий и очень сладкий.",
+  "question": "Где инжир?",
+  "color": "purple"
+ },
+ {
+  "id": "raspberry",
+  "name": "Малина",
+  "accent": "Мали́на",
+  "image": "r",
+  "group": "fruits",
+  "description": "Малину любят мишки.",
+  "question": "Где малина?",
+  "color": "pink"
+ },
+ {
+  "id": "blackberry",
+  "name": "Ежевика",
+  "accent": "Ежеви́ка",
+  "image": "r",
+  "group": "fruits",
+  "description": "Ежевика тёмная и вкусная.",
+  "question": "Где ежевика?",
+  "color": "black"
+ }
+]

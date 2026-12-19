@@ -1,0 +1,295 @@
+[
+ {
+  "id": "ball",
+  "name": "Мяч",
+  "accent": "Мяч",
+  "image": "26bd",
+  "group": "toys",
+  "description": "Мяч прыгает: прыг-скок!",
+  "question": "Где мяч?"
+ },
+ {
+  "id": "teddy",
+  "name": "Мишка",
+  "accent": "Ми́шка",
+  "image": "1f9f8",
+  "group": "toys",
+  "description": "Плюшевый мишка мягкий.",
+  "question": "Где мишка?"
+ },
+ {
+  "id": "car",
+  "name": "Машина",
+  "accent": "Маши́на",
+  "image": "1f697",
+  "group": "toys",
+  "description": "Машина едет: би-би!",
+  "question": "Где машина?",
+  "sound": "horn"
+ },
+ {
+  "id": "balloon",
+  "name": "Шарик",
+  "accent": "Ша́рик",
+  "image": "1f388",
+  "group": "toys",
+  "description": "Шарик летит высоко.",
+  "question": "Где шарик?"
+ },
+ {
+  "id": "kite",
+  "name": "Воздушный змей",
+  "accent": "Возду́шный змей",
+  "image": "1fa81",
+  "group": "toys",
+  "description": "Воздушный змей летает на ветру.",
+  "question": "Где воздушный змей?"
+ },
+ {
+  "id": "drum",
+  "name": "Барабан",
+  "accent": "Бараба́н",
+  "image": "1f941",
+  "group": "toys",
+  "description": "Барабан стучит: бум-бум!",
+  "question": "Где барабан?",
+  "sound": "drum"
+ },
+ {
+  "id": "cup",
+  "name": "Чашка",
+  "accent": "Ча́шка",
+  "image": "2615",
+  "group": "kitchen",
+  "description": "Из чашки мы пьём.",
+  "question": "Где чашка?"
+ },
+ {
+  "id": "spoon",
+  "name": "Ложка",
+  "accent": "Ло́жка",
+  "image": "1f944",
+  "group": "kitchen",
+  "description": "Ложкой мы едим кашу.",
+  "question": "Где ложка?"
+ },
+ {
+  "id": "plate",
+  "name": "Тарелка",
+  "accent": "Таре́лка",
+  "image": "1f37d-fe0f",
+  "group": "kitchen",
+  "description": "На тарелку кладут еду.",
+  "question": "Где тарелка?"
+ },
+ {
+  "id": "bottle",
+  "name": "Бутылочка",
+  "accent": "Буты́лочка",
+  "image": "1f37c",
+  "group": "kitchen",
+  "description": "В бутылочке молоко.",
+  "question": "Где бутылочка?"
+ },
+ {
+  "id": "chair",
+  "name": "Стул",
+  "accent": "Сту́л",
+  "image": "1fa91",
+  "group": "home",
+  "description": "На стуле сидят.",
+  "question": "Где стул?"
+ },
+ {
+  "id": "bed",
+  "name": "Кровать",
+  "accent": "Крова́ть",
+  "image": "1f6cf-fe0f",
+  "group": "home",
+  "description": "В кровати мы спим.",
+  "question": "Где кровать?"
+ },
+ {
+  "id": "sofa",
+  "name": "Диван",
+  "accent": "Дива́н",
+  "image": "1f6cb-fe0f",
+  "group": "home",
+  "description": "Диван большой и мягкий.",
+  "question": "Где диван?"
+ },
+ {
+  "id": "lamp",
+  "name": "Лампочка",
+  "accent": "Ла́мпочка",
+  "image": "1f4a1",
+  "group": "home",
+  "description": "Лампочка светит.",
+  "question": "Где лампочка?"
+ },
+ {
+  "id": "clock",
+  "name": "Будильник",
+  "accent": "Буди́льник",
+  "image": "23f0",
+  "group": "home",
+  "description": "Будильник звонит утром.",
+  "question": "Где будильник?",
+  "sound": "alarm"
+ },
+ {
+  "id": "door",
+  "name": "Дверь",
+  "accent": "Дверь",
+  "image": "1f6aa",
+  "group": "home",
+  "description": "Дверь открывается. Тук-тук!",
+  "question": "Где дверь?",
+  "sound": "knock"
+ },
+ {
+  "id": "mirror",
+  "name": "Зеркало",
+  "accent": "Зе́ркало",
+  "image": "1fa9e",
+  "group": "home",
+  "description": "В зеркале ты видишь себя.",
+  "question": "Где зеркало?"
+ },
+ {
+  "id": "key",
+  "name": "Ключ",
+  "accent": "Клю́ч",
+  "image": "1f511",
+  "group": "home",
+  "description": "Ключ открывает дверь.",
+  "question": "Где ключ?"
+ },
+ {
+  "id": "book",
+  "name": "Книга",
+  "accent": "Кни́га",
+  "image": "1f4d6",
+  "group": "school",
+  "description": "Книгу мы читаем.",
+  "question": "Где книга?"
+ },
+ {
+  "id": "pencil",
+  "name": "Карандаш",
+  "accent": "Каранда́ш",
+  "image": "270f-fe0f",
+  "group": "school",
+  "description": "Карандашом мы рисуем.",
+  "question": "Где карандаш?"
+ },
+ {
+  "id": "scissors",
+  "name": "Ножницы",
+  "accent": "Но́жницы",
+  "image": "2702-fe0f",
+  "group": "school",
+  "description": "Ножницы режут бумагу.",
+  "question": "Где ножницы?"
+ },
+ {
+  "id": "backpack",
+  "name": "Рюкзак",
+  "accent": "Рюкза́к",
+  "image": "1f392",
+  "group": "school",
+  "description": "Рюкзак носят на спине.",
+  "question": "Где рюкзак?"
+ },
+ {
+  "id": "toothbrush",
+  "name": "Зубная щётка",
+  "accent": "Зубна́я щётка",
+  "image": "1faa5",
+  "group": "bath",
+  "description": "Щёткой мы чистим зубы.",
+  "question": "Где зубная щётка?",
+  "sound": "teeth"
+ },
+ {
+  "id": "soap",
+  "name": "Мыло",
+  "accent": "Мы́ло",
+  "image": "1f9fc",
+  "group": "bath",
+  "description": "Мылом мы моем руки.",
+  "question": "Где мыло?"
+ },
+ {
+  "id": "bathtub",
+  "name": "Ванна",
+  "accent": "Ва́нна",
+  "image": "1f6c1",
+  "group": "bath",
+  "description": "В ванне мы купаемся.",
+  "question": "Где ванна?"
+ },
+ {
+  "id": "bucket",
+  "name": "Ведро",
+  "accent": "Ведро́",
+  "image": "1faa3",
+  "group": "bath",
+  "description": "В ведро наливают воду.",
+  "question": "Где ведро?"
+ },
+ {
+  "id": "umbrella",
+  "name": "Зонтик",
+  "accent": "Зо́нтик",
+  "image": "2614",
+  "group": "clothes",
+  "description": "Зонтик прячет от дождя.",
+  "question": "Где зонтик?"
+ },
+ {
+  "id": "cap",
+  "name": "Кепка",
+  "accent": "Ке́пка",
+  "image": "1f9e2",
+  "group": "clothes",
+  "description": "Кепку надевают на голову.",
+  "question": "Где кепка?"
+ },
+ {
+  "id": "socks",
+  "name": "Носки",
+  "accent": "Носки́",
+  "image": "1f9e6",
+  "group": "clothes",
+  "description": "Носки греют ножки.",
+  "question": "Где носки?"
+ },
+ {
+  "id": "shoe",
+  "name": "Кроссовок",
+  "accent": "Кроссо́вок",
+  "image": "1f45f",
+  "group": "clothes",
+  "description": "В кроссовках удобно бегать.",
+  "question": "Где кроссовок?"
+ },
+ {
+  "id": "dress",
+  "name": "Платье",
+  "accent": "Пла́тье",
+  "image": "1f457",
+  "group": "clothes",
+  "description": "Платье красивое.",
+  "question": "Где платье?"
+ },
+ {
+  "id": "tshirt",
+  "name": "Футболка",
+  "accent": "Футбо́лка",
+  "image": "1f455",
+  "group": "clothes",
+  "description": "Футболку мы надеваем летом.",
+  "question": "Где футболка?"
+ }
+]

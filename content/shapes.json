@@ -1,0 +1,232 @@
+[
+ {
+  "id": "circle",
+  "name": "Круг",
+  "accent": "Круг",
+  "image": "r",
+  "group": "flat",
+  "description": "Круг похож на колесо.",
+  "question": "Где круг?",
+  "lookalike": "1f36a"
+ },
+ {
+  "id": "square",
+  "name": "Квадрат",
+  "accent": "Квадра́т",
+  "image": "r",
+  "group": "flat",
+  "description": "У квадрата четыре равные стороны.",
+  "question": "Где квадрат?",
+  "lookalike": "1f5bc-fe0f"
+ },
+ {
+  "id": "triangle",
+  "name": "Треугольник",
+  "accent": "Треуго́льник",
+  "image": "r",
+  "group": "flat",
+  "description": "У треугольника три уголка.",
+  "question": "Где треугольник?",
+  "lookalike": "1f355"
+ },
+ {
+  "id": "rectangle",
+  "name": "Прямоугольник",
+  "accent": "Прямоуго́льник",
+  "image": "r",
+  "group": "flat",
+  "description": "Прямоугольник похож на дверь.",
+  "question": "Где прямоугольник?",
+  "lookalike": "1f6aa"
+ },
+ {
+  "id": "oval",
+  "name": "Овал",
+  "accent": "Ова́л",
+  "image": "r",
+  "group": "flat",
+  "description": "Овал похож на яйцо.",
+  "question": "Где овал?",
+  "lookalike": "1f95a"
+ },
+ {
+  "id": "star",
+  "name": "Звезда",
+  "accent": "Звезда́",
+  "image": "r",
+  "group": "flat",
+  "description": "Звезда сияет в небе.",
+  "question": "Где звезда?"
+ },
+ {
+  "id": "heart",
+  "name": "Сердечко",
+  "accent": "Серде́чко",
+  "image": "r",
+  "group": "flat",
+  "description": "Сердечко значит: я тебя люблю.",
+  "question": "Где сердечко?"
+ },
+ {
+  "id": "rhombus",
+  "name": "Ромб",
+  "accent": "Ромб",
+  "image": "r",
+  "group": "flat",
+  "description": "Ромб похож на воздушного змея.",
+  "question": "Где ромб?",
+  "lookalike": "1fa81"
+ },
+ {
+  "id": "pentagon",
+  "name": "Пятиугольник",
+  "accent": "Пятиуго́льник",
+  "image": "r",
+  "group": "flat",
+  "description": "У пятиугольника пять уголков.",
+  "question": "Где пятиугольник?"
+ },
+ {
+  "id": "hexagon",
+  "name": "Шестиугольник",
+  "accent": "Шестиуго́льник",
+  "image": "r",
+  "group": "flat",
+  "description": "Шестиугольник похож на соты.",
+  "question": "Где шестиугольник?"
+ },
+ {
+  "id": "octagon",
+  "name": "Восьмиугольник",
+  "accent": "Восьмиуго́льник",
+  "image": "r",
+  "group": "flat",
+  "description": "У восьмиугольника восемь уголков.",
+  "question": "Где восьмиугольник?"
+ },
+ {
+  "id": "trapezoid",
+  "name": "Трапеция",
+  "accent": "Трапе́ция",
+  "image": "r",
+  "group": "flat",
+  "description": "Трапеция похожа на крышу.",
+  "question": "Где трапеция?"
+ },
+ {
+  "id": "crescent",
+  "name": "Полумесяц",
+  "accent": "Полуме́сяц",
+  "image": "r",
+  "group": "flat",
+  "description": "Полумесяц светит ночью.",
+  "question": "Где полумесяц?",
+  "lookalike": "1f319"
+ },
+ {
+  "id": "cross",
+  "name": "Крестик",
+  "accent": "Кре́стик",
+  "image": "r",
+  "group": "flat",
+  "description": "Крестик похож на плюс.",
+  "question": "Где крестик?"
+ },
+ {
+  "id": "ring",
+  "name": "Кольцо",
+  "accent": "Кольцо́",
+  "image": "r",
+  "group": "flat",
+  "description": "У кольца внутри дырочка.",
+  "question": "Где кольцо?",
+  "lookalike": "1f369"
+ },
+ {
+  "id": "semicircle",
+  "name": "Полукруг",
+  "accent": "Полукру́г",
+  "image": "r",
+  "group": "flat",
+  "description": "Полукруг это половинка круга.",
+  "question": "Где полукруг?"
+ },
+ {
+  "id": "drop",
+  "name": "Капля",
+  "accent": "Ка́пля",
+  "image": "r",
+  "group": "flat",
+  "description": "Капля капает: кап-кап!",
+  "question": "Где капля?",
+  "lookalike": "1f4a7"
+ },
+ {
+  "id": "arrow",
+  "name": "Стрелка",
+  "accent": "Стре́лка",
+  "image": "r",
+  "group": "flat",
+  "description": "Стрелка показывает дорогу.",
+  "question": "Где стрелка?"
+ },
+ {
+  "id": "flower",
+  "name": "Цветочек",
+  "accent": "Цвето́чек",
+  "image": "r",
+  "group": "flat",
+  "description": "У цветочка есть лепестки.",
+  "question": "Где цветочек?",
+  "lookalike": "1f338"
+ },
+ {
+  "id": "sphere",
+  "name": "Шар",
+  "accent": "Шар",
+  "image": "r",
+  "group": "solid",
+  "description": "Шар катится.",
+  "question": "Где шар?",
+  "lookalike": "26bd"
+ },
+ {
+  "id": "cube",
+  "name": "Куб",
+  "accent": "Ку́б",
+  "image": "r",
+  "group": "solid",
+  "description": "Из кубиков строят башню.",
+  "question": "Где куб?",
+  "lookalike": "1f381"
+ },
+ {
+  "id": "cone",
+  "name": "Конус",
+  "accent": "Ко́нус",
+  "image": "r",
+  "group": "solid",
+  "description": "Конус похож на рожок мороженого.",
+  "question": "Где конус?",
+  "lookalike": "1f366"
+ },
+ {
+  "id": "cylinder",
+  "name": "Цилиндр",
+  "accent": "Цили́ндр",
+  "image": "r",
+  "group": "solid",
+  "description": "Цилиндр похож на баночку.",
+  "question": "Где цилиндр?",
+  "lookalike": "1f941"
+ },
+ {
+  "id": "pyramid",
+  "name": "Пирамида",
+  "accent": "Пирами́да",
+  "image": "r",
+  "group": "solid",
+  "description": "У пирамиды острая верхушка.",
+  "question": "Где пирамида?"
+ }
+]

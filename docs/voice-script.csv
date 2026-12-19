@@ -1,0 +1,728 @@
+﻿topic,clip,text
+animals,dog.n,Соба́ка.
+animals,dog.q,Где соба́ка?
+animals,dog.d,Соба́ка говори́т: гав-гав!
+animals,cat.n,Ко́шка.
+animals,cat.q,Где ко́шка?
+animals,cat.d,Ко́шка говори́т: мя́у!
+animals,cow.n,Коро́ва.
+animals,cow.q,Где коро́ва?
+animals,cow.d,Коро́ва говори́т: му-у! Она́ даёт молоко́.
+animals,horse.n,Ло́шадь.
+animals,horse.q,Где ло́шадь?
+animals,horse.d,Ло́шадь говори́т: и́го-го!
+animals,horse.s,Иго-го́! Иго-го́!
+animals,sheep.n,Ове́чка.
+animals,sheep.q,Где ове́чка?
+animals,sheep.d,Ове́чка говори́т: бе-е!
+animals,pig.n,Сви́нка.
+animals,pig.q,Где сви́нка?
+animals,pig.d,Сви́нка говори́т: хрю-хрю!
+animals,goat.n,Ко́зочка.
+animals,goat.q,Где ко́зочка?
+animals,goat.d,Ко́зочка говори́т: ме-е!
+animals,rabbit.n,Кро́лик.
+animals,rabbit.q,Где кро́лик?
+animals,rabbit.d,Кро́лик лю́бит морко́вку.
+animals,rooster.n,Петушо́к.
+animals,rooster.q,Где петушо́к?
+animals,rooster.d,Петушо́к кричи́т: кукареку́!
+animals,hen.n,Ку́рица.
+animals,hen.q,Где ку́рица?
+animals,hen.d,Ку́рица говори́т: ко-ко-ко!
+animals,duck.n,У́тка.
+animals,duck.q,Где у́тка?
+animals,duck.d,У́тка говори́т: кря-кря!
+animals,duck.s,Кря-кря! Кря-кря!
+animals,elephant.n,Слон.
+animals,elephant.q,Где слон?
+animals,elephant.d,Слон большо́й. У него́ дли́нный хо́бот.
+animals,lion.n,Лев.
+animals,lion.q,Где лев?
+animals,lion.d,У льва пы́шная гри́ва.
+animals,tiger.n,Тигр.
+animals,tiger.q,Где тигр?
+animals,tiger.d,Тигр полоса́тый.
+animals,bear.n,Медве́дь.
+animals,bear.q,Где медве́дь?
+animals,bear.d,Медве́дь лю́бит мёд.
+animals,wolf.n,Волк.
+animals,wolf.q,Где волк?
+animals,wolf.d,Волк живёт в лесу́.
+animals,fox.n,Лиса́.
+animals,fox.q,Где лиса́?
+animals,fox.d,У лисы́ ры́жий пуши́стый хвост.
+animals,monkey.n,Обезья́нка.
+animals,monkey.q,Где обезья́нка?
+animals,monkey.d,Обезья́нка лю́бит бана́ны.
+animals,giraffe.n,Жира́ф.
+animals,giraffe.q,Где жира́ф?
+animals,giraffe.d,У жира́фа дли́нная ше́я.
+animals,zebra.n,Зе́бра.
+animals,zebra.q,Где зе́бра?
+animals,zebra.d,Зе́бра вся в поло́сках.
+animals,hedgehog.n,Ёжик.
+animals,hedgehog.q,Где ёжик?
+animals,hedgehog.d,Ёжик колю́чий.
+animals,frog.n,Лягу́шка.
+animals,frog.q,Где лягу́шка?
+animals,frog.d,Лягу́шка говори́т: ква-ква!
+animals,owl.n,Сова́.
+animals,owl.q,Где сова́?
+animals,owl.d,Сова́ не спит но́чью. Угу́!
+animals,turtle.n,Черепа́ха.
+animals,turtle.q,Где черепа́ха?
+animals,turtle.d,Черепа́ха хо́дит ме́дленно.
+animals,mouse.n,Мы́шка.
+animals,mouse.q,Где мы́шка?
+animals,mouse.d,Мы́шка говори́т: пи-пи-пи!
+animals,mouse.s,Пи-пи-пи! Пи-пи-пи!
+animals,squirrel.n,Бе́лка.
+animals,squirrel.q,Где бе́лка?
+animals,squirrel.d,Бе́лка лю́бит оре́шки.
+animals,camel.n,Верблю́д.
+animals,camel.q,Где верблю́д?
+animals,camel.d,У верблю́да на спине́ горб.
+animals,penguin.n,Пингви́н.
+animals,penguin.q,Где пингви́н?
+animals,penguin.d,"Пингви́н живёт там, где хо́лодно."
+animals,bee.n,Пчела́.
+animals,bee.q,Где пчела́?
+animals,bee.d,Пчела́ де́лает мёд. Жу-жу-жу!
+colors,red.n,Кра́сный.
+colors,red.q,Где кра́сный цвет?
+colors,red.d,"Кра́сный, как помидо́р."
+colors,orange.n,Ора́нжевый.
+colors,orange.q,Где ора́нжевый цвет?
+colors,orange.d,"Ора́нжевый, как апельси́н."
+colors,yellow.n,Жёлтый.
+colors,yellow.q,Где жёлтый цвет?
+colors,yellow.d,"Жёлтый, как со́лнышко."
+colors,green.n,Зелёный.
+colors,green.q,Где зелёный цвет?
+colors,green.d,"Зелёный, как тра́вка."
+colors,sky.n,Голубо́й.
+colors,sky.q,Где голубо́й цвет?
+colors,sky.d,"Голубо́й, как не́бо."
+colors,blue.n,Си́ний.
+colors,blue.q,Где си́ний цвет?
+colors,blue.d,"Си́ний, как мо́ре."
+colors,purple.n,Фиоле́товый.
+colors,purple.q,Где фиоле́товый цвет?
+colors,purple.d,"Фиоле́товый, как баклажа́н."
+colors,pink.n,Ро́зовый.
+colors,pink.q,Где ро́зовый цвет?
+colors,pink.d,"Ро́зовый, как поросёнок."
+colors,brown.n,Кори́чневый.
+colors,brown.q,Где кори́чневый цвет?
+colors,brown.d,"Кори́чневый, как ми́шка."
+colors,black.n,Чёрный.
+colors,black.q,Где чёрный цвет?
+colors,black.d,"Чёрный, как ночь."
+colors,white.n,Бе́лый.
+colors,white.q,Где бе́лый цвет?
+colors,white.d,"Бе́лый, как снег."
+colors,gray.n,Се́рый.
+colors,gray.q,Где се́рый цвет?
+colors,gray.d,"Се́рый, как слон."
+colors,beige.n,Бе́жевый.
+colors,beige.q,Где бе́жевый цвет?
+colors,beige.d,"Бе́жевый, как пече́нье."
+colors,burgundy.n,Бордо́вый.
+colors,burgundy.q,Где бордо́вый цвет?
+colors,burgundy.d,"Бордо́вый, как свёкла."
+colors,turquoise.n,Бирюзо́вый.
+colors,turquoise.q,Где бирюзо́вый цвет?
+colors,turquoise.d,"Бирюзо́вый, как морска́я волна́."
+colors,lime.n,Сала́товый.
+colors,lime.q,Где сала́товый цвет?
+colors,lime.d,"Сала́товый, как молодо́й листо́чек."
+colors,raspberry.n,Мали́новый.
+colors,raspberry.q,Где мали́новый цвет?
+colors,raspberry.d,"Мали́новый, как сла́дкая мали́на."
+colors,gold.n,Золото́й.
+colors,gold.q,Где золото́й цвет?
+colors,gold.d,"Золото́й, как коро́на."
+colors,silver.n,Сере́бряный.
+colors,silver.q,Где сере́бряный цвет?
+colors,silver.d,"Сере́бряный, как ло́жка."
+colors,lilac.n,Сире́невый.
+colors,lilac.q,Где сире́невый цвет?
+colors,lilac.d,"Сире́невый, как цвето́к сире́ни."
+fruits,apple.n,Я́блоко.
+fruits,apple.q,Где я́блоко?
+fruits,apple.d,Я́блоко растёт на де́реве. Хрум-хрум!
+fruits,banana.n,Бана́н.
+fruits,banana.q,Где бана́н?
+fruits,banana.d,Бана́н сла́дкий и мя́гкий.
+fruits,fruits~orange.n,Апельси́н.
+fruits,fruits~orange.q,Где апельси́н?
+fruits,fruits~orange.d,Апельси́н со́чный и ора́нжевый.
+fruits,pear.n,Гру́ша.
+fruits,pear.q,Где гру́ша?
+fruits,pear.d,Гру́ша сла́дкая и со́чная.
+fruits,strawberry.n,Клубни́ка.
+fruits,strawberry.q,Где клубни́ка?
+fruits,strawberry.d,Клубни́ка сла́дкая и кра́сная.
+fruits,watermelon.n,Арбу́з.
+fruits,watermelon.q,Где арбу́з?
+fruits,watermelon.d,"Арбу́з большо́й, а внутри́ кра́сный."
+fruits,grape.n,Виногра́д.
+fruits,grape.q,Где виногра́д?
+fruits,grape.d,Виногра́д растёт гро́здьями.
+fruits,peach.n,Пе́рсик.
+fruits,peach.q,Где пе́рсик?
+fruits,peach.d,Пе́рсик мя́гкий и пуши́стый.
+fruits,cherry.n,Ви́шня.
+fruits,cherry.q,Где ви́шня?
+fruits,cherry.d,У ви́шни внутри́ ко́сточка.
+fruits,pineapple.n,Анана́с.
+fruits,pineapple.q,Где анана́с?
+fruits,pineapple.d,У анана́са зелёный хво́стик.
+fruits,kiwi.n,Ки́ви.
+fruits,kiwi.q,Где ки́ви?
+fruits,kiwi.d,Ки́ви внутри́ зелёный.
+fruits,lemon.n,Лимо́н.
+fruits,lemon.q,Где лимо́н?
+fruits,lemon.d,Лимо́н жёлтый и ки́слый.
+fruits,mango.n,Ма́нго.
+fruits,mango.q,Где ма́нго?
+fruits,mango.d,Ма́нго сла́дкое и арома́тное.
+fruits,melon.n,Ды́ня.
+fruits,melon.q,Где ды́ня?
+fruits,melon.d,Ды́ня больша́я и сла́дкая.
+fruits,blueberry.n,Черни́ка.
+fruits,blueberry.q,Где черни́ка?
+fruits,blueberry.d,Черни́ка растёт в лесу́.
+fruits,coconut.n,Коко́с.
+fruits,coconut.q,Где коко́с?
+fruits,coconut.d,"Коко́с твёрдый, а внутри́ бе́лый."
+fruits,pomegranate.n,Грана́т.
+fruits,pomegranate.q,Где грана́т?
+fruits,pomegranate.d,В грана́те мно́го кра́сных зёрнышек.
+fruits,apricot.n,Абрико́с.
+fruits,apricot.q,Где абрико́с?
+fruits,apricot.d,Абрико́с ма́ленький и сла́дкий.
+fruits,plum.n,Сли́ва.
+fruits,plum.q,Где сли́ва?
+fruits,plum.d,Сли́ва фиоле́товая и гла́дкая.
+fruits,persimmon.n,Хурма́.
+fruits,persimmon.q,Где хурма́?
+fruits,persimmon.d,Хурма́ созрева́ет о́сенью.
+fruits,fig.n,Инжи́р.
+fruits,fig.q,Где инжи́р?
+fruits,fig.d,Инжи́р мя́гкий и о́чень сла́дкий.
+fruits,fruits~raspberry.n,Мали́на.
+fruits,fruits~raspberry.q,Где мали́на?
+fruits,fruits~raspberry.d,Мали́ну лю́бят ми́шки.
+fruits,blackberry.n,Ежеви́ка.
+fruits,blackberry.q,Где ежеви́ка?
+fruits,blackberry.d,Ежеви́ка тёмная и вку́сная.
+logic,l-big.n,Большо́й.
+logic,l-big.q,Где большо́й ми́шка?
+logic,l-big.d,Большо́й ми́шка.
+logic,l-small.n,Ма́ленький.
+logic,l-small.q,Где ма́ленький ми́шка?
+logic,l-small.d,Ма́ленький ми́шка.
+logic,l-many.n,Мно́го.
+logic,l-many.q,Где мно́го я́блок?
+logic,l-many.d,Мно́го я́блок.
+logic,l-few.n,Ма́ло.
+logic,l-few.q,Где ма́ло я́блок?
+logic,l-few.d,Ма́ло я́блок.
+logic,l-long.n,Дли́нный.
+logic,l-long.q,Где дли́нная гу́сеница?
+logic,l-long.d,Дли́нная гу́сеница.
+logic,l-short.n,Коро́ткий.
+logic,l-short.q,Где коро́ткая гу́сеница?
+logic,l-short.d,Коро́ткая гу́сеница.
+logic,l-tall.n,Высо́кий.
+logic,l-tall.q,Где высо́кая ба́шня?
+logic,l-tall.d,Высо́кая ба́шня.
+logic,l-low.n,Ни́зкий.
+logic,l-low.q,Где ни́зкая ба́шня?
+logic,l-low.d,Ни́зкая ба́шня.
+logic,l-full.n,По́лный.
+logic,l-full.q,Где по́лный стака́н?
+logic,l-full.d,По́лный стака́н со́ка.
+logic,l-empty.n,Пусто́й.
+logic,l-empty.q,Где пусто́й стака́н?
+logic,l-empty.d,Пусто́й стака́н.
+logic,l-day.n,День.
+logic,l-day.q,Где день?
+logic,l-day.d,Днём све́тит со́лнышко.
+logic,l-night.n,Ночь.
+logic,l-night.q,Где ночь?
+logic,l-night.d,Но́чью све́тит луна́.
+logic,l-hot.n,Горя́чий.
+logic,l-hot.q,Где горя́чий суп?
+logic,l-hot.d,Горя́чий суп. Осторо́жно!
+logic,l-cold.n,Холо́дный.
+logic,l-cold.q,Где холо́дный лёд?
+logic,l-cold.d,Холо́дный лёд.
+logic,l-open.n,Откры́тый.
+logic,l-open.q,Где откры́тый замо́к?
+logic,l-open.d,Замо́к откры́т.
+logic,l-closed.n,Закры́тый.
+logic,l-closed.q,Где закры́тый замо́к?
+logic,l-closed.d,Замо́к закры́т.
+logic,l-happy.n,Весёлый.
+logic,l-happy.q,Кто весёлый?
+logic,l-happy.d,Он ве́село улыба́ется.
+logic,l-sad.n,Гру́стный.
+logic,l-sad.q,Кто гру́стный?
+logic,l-sad.d,Ему́ гру́стно. Дава́й его́ обни́мем!
+logic,l-fast.n,Бы́стрый.
+logic,l-fast.q,Кто бы́стрый?
+logic,l-fast.d,Лоша́дка бежи́т бы́стро.
+logic,l-slow.n,Ме́дленный.
+logic,l-slow.q,Кто ме́дленный?
+logic,l-slow.d,Ули́тка ползёт ме́дленно.
+logic,l-sweet.n,Сла́дкий.
+logic,l-sweet.q,Что сла́дкое?
+logic,l-sweet.d,Конфе́та сла́дкая.
+logic,l-sour.n,Ки́слый.
+logic,l-sour.q,Что ки́слое?
+logic,l-sour.d,Лимо́н ки́слый.
+logic,l-heavy.n,Тяжёлый.
+logic,l-heavy.q,Что тяжёлое?
+logic,l-heavy.d,Ка́мень тяжёлый.
+logic,l-light.n,Лёгкий.
+logic,l-light.q,Что лёгкое?
+logic,l-light.d,Пёрышко лёгкое.
+numbers,n1.n,Оди́н.
+numbers,n1.q,Где ци́фра оди́н?
+numbers,n1.d,У тебя́ оди́н нос.
+numbers,n2.n,Два.
+numbers,n2.q,Где ци́фра два?
+numbers,n2.d,У тебя́ два гла́за.
+numbers,n3.n,Три.
+numbers,n3.q,Где ци́фра три?
+numbers,n3.d,"Три, как уголки́ у треуго́льника."
+numbers,n4.n,Четы́ре.
+numbers,n4.q,Где ци́фра четы́ре?
+numbers,n4.d,У ко́шки четы́ре ла́пы.
+numbers,n5.n,Пять.
+numbers,n5.q,Где ци́фра пять?
+numbers,n5.d,На руке́ пять па́льчиков.
+numbers,n6.n,Шесть.
+numbers,n6.q,Где ци́фра шесть?
+numbers,n6.d,У жука́ шесть ла́пок.
+numbers,n7.n,Семь.
+numbers,n7.q,Где ци́фра семь?
+numbers,n7.d,В ра́дуге семь цвето́в.
+numbers,n8.n,Во́семь.
+numbers,n8.q,Где ци́фра во́семь?
+numbers,n8.d,У осьмино́га во́семь ног.
+numbers,n9.n,Де́вять.
+numbers,n9.q,Где ци́фра де́вять?
+numbers,n9.d,"Де́вять, как ке́глей в игре́."
+numbers,n10.n,Де́сять.
+numbers,n10.q,Где число́ де́сять?
+numbers,n10.d,На двух рука́х де́сять па́льчиков.
+numbers,n11.n,Оди́ннадцать.
+numbers,n11.q,Где число́ оди́ннадцать?
+numbers,n11.d,По́сле числа́ де́сять идёт оди́ннадцать.
+numbers,n12.n,Двена́дцать.
+numbers,n12.q,Где число́ двена́дцать?
+numbers,n12.d,По́сле числа́ оди́ннадцать идёт двена́дцать.
+numbers,n13.n,Трина́дцать.
+numbers,n13.q,Где число́ трина́дцать?
+numbers,n13.d,По́сле числа́ двена́дцать идёт трина́дцать.
+numbers,n14.n,Четы́рнадцать.
+numbers,n14.q,Где число́ четы́рнадцать?
+numbers,n14.d,По́сле числа́ трина́дцать идёт четы́рнадцать.
+numbers,n15.n,Пятна́дцать.
+numbers,n15.q,Где число́ пятна́дцать?
+numbers,n15.d,По́сле числа́ четы́рнадцать идёт пятна́дцать.
+numbers,n16.n,Шестна́дцать.
+numbers,n16.q,Где число́ шестна́дцать?
+numbers,n16.d,По́сле числа́ пятна́дцать идёт шестна́дцать.
+numbers,n17.n,Семна́дцать.
+numbers,n17.q,Где число́ семна́дцать?
+numbers,n17.d,По́сле числа́ шестна́дцать идёт семна́дцать.
+numbers,n18.n,Восемна́дцать.
+numbers,n18.q,Где число́ восемна́дцать?
+numbers,n18.d,По́сле числа́ семна́дцать идёт восемна́дцать.
+numbers,n19.n,Девятна́дцать.
+numbers,n19.q,Где число́ девятна́дцать?
+numbers,n19.d,По́сле числа́ восемна́дцать идёт девятна́дцать.
+numbers,n20.n,Два́дцать.
+numbers,n20.q,Где число́ два́дцать?
+numbers,n20.d,По́сле числа́ девятна́дцать идёт два́дцать.
+objects,ball.n,Мяч.
+objects,ball.q,Где мяч?
+objects,ball.d,Мяч пры́гает: прыг-скок!
+objects,teddy.n,Ми́шка.
+objects,teddy.q,Где ми́шка?
+objects,teddy.d,Плю́шевый ми́шка мя́гкий.
+objects,car.n,Маши́на.
+objects,car.q,Где маши́на?
+objects,car.d,Маши́на е́дет: би-би!
+objects,balloon.n,Ша́рик.
+objects,balloon.q,Где ша́рик?
+objects,balloon.d,Ша́рик лети́т высоко́.
+objects,kite.n,Возду́шный змей.
+objects,kite.q,Где возду́шный змей?
+objects,kite.d,Возду́шный змей лета́ет на ветру́.
+objects,drum.n,Бараба́н.
+objects,drum.q,Где бараба́н?
+objects,drum.d,Бараба́н стучи́т: бум-бум!
+objects,cup.n,Ча́шка.
+objects,cup.q,Где ча́шка?
+objects,cup.d,Из ча́шки мы пьём.
+objects,spoon.n,Ло́жка.
+objects,spoon.q,Где ло́жка?
+objects,spoon.d,Ло́жкой мы еди́м ка́шу.
+objects,plate.n,Таре́лка.
+objects,plate.q,Где таре́лка?
+objects,plate.d,На таре́лку кладу́т еду́.
+objects,bottle.n,Буты́лочка.
+objects,bottle.q,Где буты́лочка?
+objects,bottle.d,В буты́лочке молоко́.
+objects,chair.n,Стул.
+objects,chair.q,Где стул?
+objects,chair.d,На сту́ле сидя́т.
+objects,bed.n,Крова́ть.
+objects,bed.q,Где крова́ть?
+objects,bed.d,В крова́ти мы спим.
+objects,sofa.n,Дива́н.
+objects,sofa.q,Где дива́н?
+objects,sofa.d,Дива́н большо́й и мя́гкий.
+objects,lamp.n,Ла́мпочка.
+objects,lamp.q,Где ла́мпочка?
+objects,lamp.d,Ла́мпочка све́тит.
+objects,clock.n,Буди́льник.
+objects,clock.q,Где буди́льник?
+objects,clock.d,Буди́льник звони́т у́тром.
+objects,door.n,Дверь.
+objects,door.q,Где дверь?
+objects,door.d,Дверь открыва́ется. Тук-тук!
+objects,mirror.n,Зе́ркало.
+objects,mirror.q,Где зе́ркало?
+objects,mirror.d,В зе́ркале ты ви́дишь себя́.
+objects,key.n,Ключ.
+objects,key.q,Где ключ?
+objects,key.d,Ключ открыва́ет дверь.
+objects,book.n,Кни́га.
+objects,book.q,Где кни́га?
+objects,book.d,Кни́гу мы чита́ем.
+objects,pencil.n,Каранда́ш.
+objects,pencil.q,Где каранда́ш?
+objects,pencil.d,Карандашо́м мы рису́ем.
+objects,scissors.n,Но́жницы.
+objects,scissors.q,Где но́жницы?
+objects,scissors.d,Но́жницы ре́жут бума́гу.
+objects,backpack.n,Рюкза́к.
+objects,backpack.q,Где рюкза́к?
+objects,backpack.d,Рюкза́к но́сят на спине́.
+objects,toothbrush.n,Зубна́я щётка.
+objects,toothbrush.q,Где зубна́я щётка?
+objects,toothbrush.d,Щёткой мы чи́стим зу́бы.
+objects,soap.n,Мы́ло.
+objects,soap.q,Где мы́ло?
+objects,soap.d,Мы́лом мы мо́ем ру́ки.
+objects,bathtub.n,Ва́нна.
+objects,bathtub.q,Где ва́нна?
+objects,bathtub.d,В ва́нне мы купа́емся.
+objects,bucket.n,Ведро́.
+objects,bucket.q,Где ведро́?
+objects,bucket.d,В ведро́ налива́ют во́ду.
+objects,umbrella.n,Зо́нтик.
+objects,umbrella.q,Где зо́нтик?
+objects,umbrella.d,Зо́нтик пря́чет от дождя́.
+objects,cap.n,Ке́пка.
+objects,cap.q,Где ке́пка?
+objects,cap.d,Ке́пку надева́ют на го́лову.
+objects,socks.n,Носки́.
+objects,socks.q,Где носки́?
+objects,socks.d,Носки́ гре́ют но́жки.
+objects,shoe.n,Кроссо́вок.
+objects,shoe.q,Где кроссо́вок?
+objects,shoe.d,В кроссо́вках удо́бно бе́гать.
+objects,dress.n,Пла́тье.
+objects,dress.q,Где пла́тье?
+objects,dress.d,Пла́тье краси́вое.
+objects,tshirt.n,Футбо́лка.
+objects,tshirt.q,Где футбо́лка?
+objects,tshirt.d,Футбо́лку мы надева́ем ле́том.
+shapes,circle.n,Круг.
+shapes,circle.q,Где круг?
+shapes,circle.d,Круг похо́ж на колесо́.
+shapes,square.n,Квадра́т.
+shapes,square.q,Где квадра́т?
+shapes,square.d,У квадра́та четы́ре ра́вные стороны́.
+shapes,triangle.n,Треуго́льник.
+shapes,triangle.q,Где треуго́льник?
+shapes,triangle.d,У треуго́льника три уголка́.
+shapes,rectangle.n,Прямоуго́льник.
+shapes,rectangle.q,Где прямоуго́льник?
+shapes,rectangle.d,Прямоуго́льник похо́ж на дверь.
+shapes,oval.n,Ова́л.
+shapes,oval.q,Где ова́л?
+shapes,oval.d,Ова́л похо́ж на яйцо́.
+shapes,star.n,Звезда́.
+shapes,star.q,Где звезда́?
+shapes,star.d,Звезда́ сия́ет в не́бе.
+shapes,heart.n,Серде́чко.
+shapes,heart.q,Где серде́чко?
+shapes,heart.d,Серде́чко зна́чит: я тебя́ люблю́.
+shapes,rhombus.n,Ромб.
+shapes,rhombus.q,Где ромб?
+shapes,rhombus.d,Ромб похо́ж на возду́шного зме́я.
+shapes,pentagon.n,Пятиуго́льник.
+shapes,pentagon.q,Где пятиуго́льник?
+shapes,pentagon.d,У пятиуго́льника пять уголко́в.
+shapes,hexagon.n,Шестиуго́льник.
+shapes,hexagon.q,Где шестиуго́льник?
+shapes,hexagon.d,Шестиуго́льник похо́ж на со́ты.
+shapes,octagon.n,Восьмиуго́льник.
+shapes,octagon.q,Где восьмиуго́льник?
+shapes,octagon.d,У восьмиуго́льника во́семь уголко́в.
+shapes,trapezoid.n,Трапе́ция.
+shapes,trapezoid.q,Где трапе́ция?
+shapes,trapezoid.d,Трапе́ция похо́жа на кры́шу.
+shapes,crescent.n,Полуме́сяц.
+shapes,crescent.q,Где полуме́сяц?
+shapes,crescent.d,Полуме́сяц све́тит но́чью.
+shapes,cross.n,Кре́стик.
+shapes,cross.q,Где кре́стик?
+shapes,cross.d,Кре́стик похо́ж на плюс.
+shapes,ring.n,Кольцо́.
+shapes,ring.q,Где кольцо́?
+shapes,ring.d,У кольца́ внутри́ ды́рочка.
+shapes,semicircle.n,Полукру́г.
+shapes,semicircle.q,Где полукру́г?
+shapes,semicircle.d,Полукру́г э́то полови́нка кру́га.
+shapes,drop.n,Ка́пля.
+shapes,drop.q,Где ка́пля?
+shapes,drop.d,Ка́пля ка́пает: кап-кап!
+shapes,arrow.n,Стре́лка.
+shapes,arrow.q,Где стре́лка?
+shapes,arrow.d,Стре́лка пока́зывает доро́гу.
+shapes,flower.n,Цвето́чек.
+shapes,flower.q,Где цвето́чек?
+shapes,flower.d,У цвето́чка есть лепестки́.
+shapes,sphere.n,Шар.
+shapes,sphere.q,Где шар?
+shapes,sphere.d,Шар ка́тится.
+shapes,cube.n,Куб.
+shapes,cube.q,Где куб?
+shapes,cube.d,Из ку́биков стро́ят ба́шню.
+shapes,cone.n,Ко́нус.
+shapes,cone.q,Где ко́нус?
+shapes,cone.d,Ко́нус похо́ж на рожо́к моро́женого.
+shapes,cylinder.n,Цили́ндр.
+shapes,cylinder.q,Где цили́ндр?
+shapes,cylinder.d,Цили́ндр похо́ж на ба́ночку.
+shapes,pyramid.n,Пирами́да.
+shapes,pyramid.q,Где пирами́да?
+shapes,pyramid.d,У пирами́ды о́страя верху́шка.
+sounds,s-car.n,Маши́на.
+sounds,s-car.q,Где маши́на?
+sounds,s-car.d,Маши́на сигна́лит: би-би!
+sounds,s-train.n,По́езд.
+sounds,s-train.q,Где по́езд?
+sounds,s-train.d,По́езд е́дет по ре́льсам.
+sounds,s-plane.n,Самолёт.
+sounds,s-plane.q,Где самолёт?
+sounds,s-plane.d,Самолёт гуди́т высоко́ в не́бе.
+sounds,s-heli.n,Вертолёт.
+sounds,s-heli.q,Где вертолёт?
+sounds,s-heli.d,У вертолёта кру́тится винт.
+sounds,s-rain.n,Дождь.
+sounds,s-rain.q,Где дождь?
+sounds,s-rain.d,До́ждик ка́пает: кап-кап-кап!
+sounds,s-wind.n,Ве́тер.
+sounds,s-wind.q,Где ве́тер?
+sounds,s-wind.d,Ве́тер шелести́т листо́чками.
+sounds,s-sea.n,Мо́ре.
+sounds,s-sea.q,Где мо́ре?
+sounds,s-sea.d,В мо́ре шумя́т во́лны.
+sounds,s-fire.n,Костёр.
+sounds,s-fire.q,Где костёр?
+sounds,s-fire.d,Костёр ти́хо потре́скивает.
+sounds,s-drops.n,Ка́пельки.
+sounds,s-drops.q,Где ка́пельки?
+sounds,s-drops.d,Ка́пельки па́дают: кап-кап!
+sounds,s-birds.n,Пти́чка.
+sounds,s-birds.q,Где пти́чка?
+sounds,s-birds.d,Пти́чка поёт пе́сенку.
+sounds,s-crow.n,Воро́на.
+sounds,s-crow.q,Где воро́на?
+sounds,s-crow.d,Воро́на говори́т: кар-кар!
+sounds,s-cricket.n,Сверчо́к.
+sounds,s-cricket.q,Где сверчо́к?
+sounds,s-cricket.d,Сверчо́к стреко́чет ве́чером.
+sounds,s-clock.n,Часы́.
+sounds,s-clock.q,Где часы́?
+sounds,s-clock.d,Часы́ ти́кают: тик-так!
+sounds,s-alarm.n,Буди́льник.
+sounds,s-alarm.q,Где буди́льник?
+sounds,s-alarm.d,Буди́льник звони́т у́тром.
+sounds,s-door.n,Дверь.
+sounds,s-door.q,Где дверь?
+sounds,s-door.d,Кто-то стучи́т в дверь: тук-тук!
+sounds,s-keys.n,Клавиату́ра.
+sounds,s-keys.q,Где клавиату́ра?
+sounds,s-keys.d,Па́льчики стуча́т по кла́вишам.
+sounds,s-teeth.n,Зубна́я щётка.
+sounds,s-teeth.q,Где зубна́я щётка?
+sounds,s-teeth.d,Чи́стим зу́бки: шур-шур!
+sounds,s-clap.n,Ладо́шки.
+sounds,s-clap.q,Где ладо́шки?
+sounds,s-clap.d,Ладо́шки хло́пают: хлоп-хлоп!
+sounds,s-drum.n,Бараба́н.
+sounds,s-drum.q,Где бараба́н?
+sounds,s-drum.d,Бараба́н стучи́т: бум-бум!
+sounds,s-piano.n,Пиани́но.
+sounds,s-piano.q,Где пиани́но?
+sounds,s-piano.d,На пиани́но нажима́ют кла́виши.
+sounds,s-guitar.n,Гита́ра.
+sounds,s-guitar.q,Где гита́ра?
+sounds,s-guitar.d,У гита́ры есть стру́ны.
+sounds,s-trumpet.n,Труба́.
+sounds,s-trumpet.q,Где труба́?
+sounds,s-trumpet.d,Труба́ гро́мко поёт.
+sounds,s-bell.n,Колоко́льчик.
+sounds,s-bell.q,Где колоко́льчик?
+sounds,s-bell.d,Колоко́льчик звени́т: динь-динь!
+sounds,s-flute.n,Ду́дочка.
+sounds,s-flute.q,Где ду́дочка?
+sounds,s-flute.d,В ду́дочку ду́ют.
+sounds,s-maracas.n,Марака́сы.
+sounds,s-maracas.q,Где марака́сы?
+sounds,s-maracas.d,Марака́сы шурша́т и гремя́т.
+vegetables,carrot.n,Морко́вь.
+vegetables,carrot.q,Где морко́вь?
+vegetables,carrot.d,Морко́вь лю́бит за́йчик.
+vegetables,potato.n,Карто́фель.
+vegetables,potato.q,Где карто́фель?
+vegetables,potato.d,Карто́фель растёт под землёй.
+vegetables,tomato.n,Помидо́р.
+vegetables,tomato.q,Где помидо́р?
+vegetables,tomato.d,Помидо́р кру́глый и кра́сный.
+vegetables,cucumber.n,Огуре́ц.
+vegetables,cucumber.q,Где огуре́ц?
+vegetables,cucumber.d,Огуре́ц зелёный и хрустя́щий.
+vegetables,corn.n,Кукуру́за.
+vegetables,corn.q,Где кукуру́за?
+vegetables,corn.d,У кукуру́зы жёлтые зёрнышки.
+vegetables,eggplant.n,Баклажа́н.
+vegetables,eggplant.q,Где баклажа́н?
+vegetables,eggplant.d,Баклажа́н фиоле́товый и блестя́щий.
+vegetables,bellpepper.n,Сла́дкий пе́рец.
+vegetables,bellpepper.q,Где сла́дкий пе́рец?
+vegetables,bellpepper.d,Сла́дкий пе́рец хрусти́т.
+vegetables,chili.n,О́стрый пе́рец.
+vegetables,chili.q,Где о́стрый пе́рец?
+vegetables,chili.d,О́стрый пе́рец щи́плет язычо́к.
+vegetables,broccoli.n,Бро́кколи.
+vegetables,broccoli.q,Где бро́кколи?
+vegetables,broccoli.d,Бро́кколи похо́жа на де́рево.
+vegetables,onion.n,Лук.
+vegetables,onion.q,Где лук?
+vegetables,onion.d,Лук кладу́т в суп.
+vegetables,garlic.n,Чесно́к.
+vegetables,garlic.q,Где чесно́к?
+vegetables,garlic.d,У чеснока́ мно́го зу́бчиков.
+vegetables,lettuce.n,Сала́т.
+vegetables,lettuce.q,Где сала́т?
+vegetables,lettuce.d,Сала́т зелёный и хрустя́щий.
+vegetables,peas.n,Горо́х.
+vegetables,peas.q,Где горо́х?
+vegetables,peas.d,Горо́шинки живу́т в стручке́.
+vegetables,beans.n,Фасо́ль.
+vegetables,beans.q,Где фасо́ль?
+vegetables,beans.d,Из фасо́ли ва́рят суп.
+vegetables,batat.n,Бата́т.
+vegetables,batat.q,Где бата́т?
+vegetables,batat.d,Бата́т похо́ж на сла́дкую карто́шку.
+vegetables,cabbage.n,Капу́ста.
+vegetables,cabbage.q,Где капу́ста?
+vegetables,cabbage.d,У капу́сты мно́го листо́чков.
+vegetables,beet.n,Свёкла.
+vegetables,beet.q,Где свёкла?
+vegetables,beet.d,Из свёклы ва́рят борщ.
+vegetables,pumpkin.n,Ты́ква.
+vegetables,pumpkin.q,Где ты́ква?
+vegetables,pumpkin.d,Ты́ква больша́я и ора́нжевая.
+vegetables,radish.n,Реди́с.
+vegetables,radish.q,Где реди́с?
+vegetables,radish.d,Реди́с ма́ленький и кру́глый.
+vegetables,zucchini.n,Кабачо́к.
+vegetables,zucchini.q,Где кабачо́к?
+vegetables,zucchini.d,Кабачо́к дли́нный и зелёный.
+vegetables,cauliflower.n,Цветна́я капу́ста.
+vegetables,cauliflower.q,Где цветна́я капу́ста?
+vegetables,cauliflower.d,Цветна́я капу́ста бе́лая и кудря́вая.
+vegetables,turnip.n,Ре́па.
+vegetables,turnip.q,Где ре́па?
+vegetables,turnip.d,"Тя́нут, потя́нут ре́пку!"
+common,praise1,Молоде́ц!
+common,praise2,Пра́вильно!
+common,praise3,Ура́! Получи́лось!
+common,praise4,Здо́рово!
+common,praise5,У́мница!
+common,praise6,Вот э́то да!
+common,praise7,Отли́чно!
+common,praise8,Су́пер!
+common,encourage1,Попро́буй ещё разо́к!
+common,encourage2,Почти́ получи́лось!
+common,encourage3,Ничего́ стра́шного! И́щем да́льше!
+common,encourage4,Дава́й пои́щем вме́сте!
+common,encourage5,У тебя́ полу́чится!
+common,done1,Ура́! Мы спра́вились!
+common,done2,Как здо́рово! Поигра́ем ещё?
+common,done3,Как ве́село игра́ть с тобо́й!
+common,idle1,Нажми́ на карти́нку!
+common,idle2,Дава́й поигра́ем!
+common,idle3,Я жду тебя́!
+common,hint,Смотри́! Вот здесь!
+common,choose,Приве́т! Вы́бери себе́ дру́га!
+common,picked,Ура́! Игра́ем вме́сте!
+common,menu1,Во что поигра́ем?
+common,menu2,Выбира́й карти́нку!
+common,bye,Вернёмся в меню́!
+common,tickle,Хи-хи-хи! Щеко́тно!
+common,cat.colors,Цве́та!
+common,cat.fruits,Фру́кты!
+common,cat.vegetables,О́вощи!
+common,cat.animals,Живо́тные!
+common,cat.objects,Предме́ты!
+common,cat.shapes,Фигу́ры!
+common,cat.numbers,Ци́фры!
+common,cat.sounds,Зву́ки!
+common,cat.logic,Ду́маем и игра́ем!
+common,game.same,Найди́ таку́ю же карти́нку!
+common,game.shadow,Чья э́то тень?
+common,game.memory,Найди́ одина́ковые карти́нки!
+common,game.look,Смотри́ внима́тельно!
+common,game.missing,Что пропа́ло?
+common,game.missing.animals,Кто спря́тался?
+common,game.puzzle,Собери́ карти́нку!
+common,game.odd,Что здесь ли́шнее?
+common,game.pop,Ло́пай пузы́рики!
+common,game.explore,Нажима́й и слу́шай!
+common,game.sound,Послу́шай! Что э́то?
+common,game.sound.animals,Послу́шай! Кто э́то?
+common,game.count,Ско́лько здесь? Дава́й посчита́ем!
+common,game.order,Нажима́й по поря́дку!
+common,game.size,Нажима́й от ма́ленького к большо́му!
+common,game.pattern,Что бу́дет да́льше?
+common,game.sort.fruits,Э́то фрукт и́ли о́вощ?
+common,game.sort.animals,Где живёт? До́ма и́ли в лесу́?
+common,game.sort.objects,Куда́ э́то поло́жим?
+common,game.lookalike,На каку́ю фигу́ру э́то похо́же?
+common,game.colorof,Како́го э́то цве́та?
+common,find.red,Что здесь кра́сное?
+common,find.orange,Что здесь ора́нжевое?
+common,find.yellow,Что здесь жёлтое?
+common,find.green,Что здесь зелёное?
+common,find.blue,Что здесь си́нее?
+common,find.purple,Что здесь фиоле́товое?
+common,find.pink,Что здесь ро́зовое?
+common,find.brown,Что здесь кори́чневое?
+only saidosh,hello,"Приве́т! Я Саи́дош, сне́жный барс! Дава́й игра́ть!"
+only lola,hello,"Приве́т! Я Ло́ла, волше́бный цвето́чек! Дава́й игра́ть!"
+only robik,hello,"Приве́т! Я Ро́бик, до́брый ро́бот! Дава́й игра́ть!"

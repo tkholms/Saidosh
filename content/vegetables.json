@@ -1,0 +1,222 @@
+[
+ {
+  "id": "carrot",
+  "name": "Морковь",
+  "accent": "Морко́вь",
+  "image": "1f955",
+  "group": "vegetables",
+  "description": "Морковь любит зайчик.",
+  "question": "Где морковь?",
+  "color": "orange"
+ },
+ {
+  "id": "potato",
+  "name": "Картофель",
+  "accent": "Карто́фель",
+  "image": "1f954",
+  "group": "vegetables",
+  "description": "Картофель растёт под землёй.",
+  "question": "Где картофель?",
+  "color": "brown"
+ },
+ {
+  "id": "tomato",
+  "name": "Помидор",
+  "accent": "Помидо́р",
+  "image": "1f345",
+  "group": "vegetables",
+  "description": "Помидор круглый и красный.",
+  "question": "Где помидор?",
+  "color": "red"
+ },
+ {
+  "id": "cucumber",
+  "name": "Огурец",
+  "accent": "Огуре́ц",
+  "image": "1f952",
+  "group": "vegetables",
+  "description": "Огурец зелёный и хрустящий.",
+  "question": "Где огурец?",
+  "color": "green"
+ },
+ {
+  "id": "corn",
+  "name": "Кукуруза",
+  "accent": "Кукуру́за",
+  "image": "1f33d",
+  "group": "vegetables",
+  "description": "У кукурузы жёлтые зёрнышки.",
+  "question": "Где кукуруза?",
+  "color": "yellow"
+ },
+ {
+  "id": "eggplant",
+  "name": "Баклажан",
+  "accent": "Баклажа́н",
+  "image": "1f346",
+  "group": "vegetables",
+  "description": "Баклажан фиолетовый и блестящий.",
+  "question": "Где баклажан?",
+  "color": "purple"
+ },
+ {
+  "id": "bellpepper",
+  "name": "Сладкий перец",
+  "accent": "Сла́дкий пе́рец",
+  "image": "1fad1",
+  "group": "vegetables",
+  "description": "Сладкий перец хрустит.",
+  "question": "Где сладкий перец?",
+  "color": "green"
+ },
+ {
+  "id": "chili",
+  "name": "Острый перец",
+  "accent": "О́стрый пе́рец",
+  "image": "1f336-fe0f",
+  "group": "vegetables",
+  "description": "Острый перец щиплет язычок.",
+  "question": "Где острый перец?",
+  "color": "red"
+ },
+ {
+  "id": "broccoli",
+  "name": "Брокколи",
+  "accent": "Бро́кколи",
+  "image": "1f966",
+  "group": "vegetables",
+  "description": "Брокколи похожа на дерево.",
+  "question": "Где брокколи?",
+  "color": "green"
+ },
+ {
+  "id": "onion",
+  "name": "Лук",
+  "accent": "Лук",
+  "image": "1f9c5",
+  "group": "vegetables",
+  "description": "Лук кладут в суп.",
+  "question": "Где лук?",
+  "color": "brown"
+ },
+ {
+  "id": "garlic",
+  "name": "Чеснок",
+  "accent": "Чесно́к",
+  "image": "1f9c4",
+  "group": "vegetables",
+  "description": "У чеснока много зубчиков.",
+  "question": "Где чеснок?",
+  "color": "white"
+ },
+ {
+  "id": "lettuce",
+  "name": "Салат",
+  "accent": "Сала́т",
+  "image": "1f96c",
+  "group": "vegetables",
+  "description": "Салат зелёный и хрустящий.",
+  "question": "Где салат?",
+  "color": "green"
+ },
+ {
+  "id": "peas",
+  "name": "Горох",
+  "accent": "Горо́х",
+  "image": "1fadb",
+  "group": "vegetables",
+  "description": "Горошинки живут в стручке.",
+  "question": "Где горох?",
+  "color": "green"
+ },
+ {
+  "id": "beans",
+  "name": "Фасоль",
+  "accent": "Фасо́ль",
+  "image": "1fad8",
+  "group": "vegetables",
+  "description": "Из фасоли варят суп.",
+  "question": "Где фасоль?",
+  "color": "brown"
+ },
+ {
+  "id": "batat",
+  "name": "Батат",
+  "accent": "Бата́т",
+  "image": "1f360",
+  "group": "vegetables",
+  "description": "Батат похож на сладкую картошку.",
+  "question": "Где батат?",
+  "color": "orange"
+ },
+ {
+  "id": "cabbage",
+  "name": "Капуста",
+  "accent": "Капу́ста",
+  "image": "r",
+  "group": "vegetables",
+  "description": "У капусты много листочков.",
+  "question": "Где капуста?",
+  "color": "green"
+ },
+ {
+  "id": "beet",
+  "name": "Свёкла",
+  "accent": "Свёкла",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Из свёклы варят борщ.",
+  "question": "Где свёкла?",
+  "color": "red"
+ },
+ {
+  "id": "pumpkin",
+  "name": "Тыква",
+  "accent": "Ты́ква",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Тыква большая и оранжевая.",
+  "question": "Где тыква?",
+  "color": "orange"
+ },
+ {
+  "id": "radish",
+  "name": "Редис",
+  "accent": "Реди́с",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Редис маленький и круглый.",
+  "question": "Где редис?",
+  "color": "pink"
+ },
+ {
+  "id": "zucchini",
+  "name": "Кабачок",
+  "accent": "Кабачо́к",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Кабачок длинный и зелёный.",
+  "question": "Где кабачок?",
+  "color": "green"
+ },
+ {
+  "id": "cauliflower",
+  "name": "Цветная капуста",
+  "accent": "Цветна́я капу́ста",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Цветная капуста белая и кудрявая.",
+  "question": "Где цветная капуста?",
+  "color": "white"
+ },
+ {
+  "id": "turnip",
+  "name": "Репа",
+  "accent": "Ре́па",
+  "image": "r",
+  "group": "vegetables",
+  "description": "Тянут, потянут репку!",
+  "question": "Где репа?",
+  "color": "yellow"
+ }
+]

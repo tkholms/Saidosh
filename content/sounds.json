@@ -1,0 +1,252 @@
+[
+ {
+  "id": "s-car",
+  "name": "Машина",
+  "accent": "Маши́на",
+  "image": "1f697",
+  "group": "road",
+  "description": "Машина сигналит: би-би!",
+  "question": "Где машина?",
+  "sound": "horn"
+ },
+ {
+  "id": "s-train",
+  "name": "Поезд",
+  "accent": "По́езд",
+  "image": "1f682",
+  "group": "road",
+  "description": "Поезд едет по рельсам.",
+  "question": "Где поезд?",
+  "sound": "train"
+ },
+ {
+  "id": "s-plane",
+  "name": "Самолёт",
+  "accent": "Самолёт",
+  "image": "2708-fe0f",
+  "group": "road",
+  "description": "Самолёт гудит высоко в небе.",
+  "question": "Где самолёт?",
+  "sound": "airplane"
+ },
+ {
+  "id": "s-heli",
+  "name": "Вертолёт",
+  "accent": "Вертолёт",
+  "image": "1f681",
+  "group": "road",
+  "description": "У вертолёта крутится винт.",
+  "question": "Где вертолёт?",
+  "sound": "helicopter"
+ },
+ {
+  "id": "s-rain",
+  "name": "Дождь",
+  "accent": "До́ждь",
+  "image": "1f327-fe0f",
+  "group": "nature",
+  "description": "Дождик капает: кап-кап-кап!",
+  "question": "Где дождь?",
+  "sound": "rain"
+ },
+ {
+  "id": "s-wind",
+  "name": "Ветер",
+  "accent": "Ве́тер",
+  "image": "1f343",
+  "group": "nature",
+  "description": "Ветер шелестит листочками.",
+  "question": "Где ветер?",
+  "sound": "wind"
+ },
+ {
+  "id": "s-sea",
+  "name": "Море",
+  "accent": "Мо́ре",
+  "image": "1f30a",
+  "group": "nature",
+  "description": "В море шумят волны.",
+  "question": "Где море?",
+  "sound": "waves"
+ },
+ {
+  "id": "s-fire",
+  "name": "Костёр",
+  "accent": "Костёр",
+  "image": "1f525",
+  "group": "nature",
+  "description": "Костёр тихо потрескивает.",
+  "question": "Где костёр?",
+  "sound": "fire"
+ },
+ {
+  "id": "s-drops",
+  "name": "Капельки",
+  "accent": "Ка́пельки",
+  "image": "1f4a7",
+  "group": "nature",
+  "description": "Капельки падают: кап-кап!",
+  "question": "Где капельки?",
+  "sound": "drops"
+ },
+ {
+  "id": "s-birds",
+  "name": "Птичка",
+  "accent": "Пти́чка",
+  "image": "1f426",
+  "group": "nature",
+  "description": "Птичка поёт песенку.",
+  "question": "Где птичка?",
+  "sound": "birds"
+ },
+ {
+  "id": "s-crow",
+  "name": "Ворона",
+  "accent": "Воро́на",
+  "image": "1f426-200d-2b1b",
+  "group": "nature",
+  "description": "Ворона говорит: кар-кар!",
+  "question": "Где ворона?",
+  "sound": "crow"
+ },
+ {
+  "id": "s-cricket",
+  "name": "Сверчок",
+  "accent": "Сверчо́к",
+  "image": "1f997",
+  "group": "nature",
+  "description": "Сверчок стрекочет вечером.",
+  "question": "Где сверчок?",
+  "sound": "cricket"
+ },
+ {
+  "id": "s-clock",
+  "name": "Часы",
+  "accent": "Часы́",
+  "image": "1f570-fe0f",
+  "group": "home",
+  "description": "Часы тикают: тик-так!",
+  "question": "Где часы?",
+  "sound": "tick"
+ },
+ {
+  "id": "s-alarm",
+  "name": "Будильник",
+  "accent": "Буди́льник",
+  "image": "23f0",
+  "group": "home",
+  "description": "Будильник звонит утром.",
+  "question": "Где будильник?",
+  "sound": "alarm"
+ },
+ {
+  "id": "s-door",
+  "name": "Дверь",
+  "accent": "Дверь",
+  "image": "1f6aa",
+  "group": "home",
+  "description": "Кто-то стучит в дверь: тук-тук!",
+  "question": "Где дверь?",
+  "sound": "knock"
+ },
+ {
+  "id": "s-keys",
+  "name": "Клавиатура",
+  "accent": "Клавиату́ра",
+  "image": "2328-fe0f",
+  "group": "home",
+  "description": "Пальчики стучат по клавишам.",
+  "question": "Где клавиатура?",
+  "sound": "keyboard"
+ },
+ {
+  "id": "s-teeth",
+  "name": "Зубная щётка",
+  "accent": "Зубна́я щётка",
+  "image": "1faa5",
+  "group": "home",
+  "description": "Чистим зубки: шур-шур!",
+  "question": "Где зубная щётка?",
+  "sound": "teeth"
+ },
+ {
+  "id": "s-clap",
+  "name": "Ладошки",
+  "accent": "Ладо́шки",
+  "image": "1f44f",
+  "group": "home",
+  "description": "Ладошки хлопают: хлоп-хлоп!",
+  "question": "Где ладошки?",
+  "sound": "clap"
+ },
+ {
+  "id": "s-drum",
+  "name": "Барабан",
+  "accent": "Бараба́н",
+  "image": "1f941",
+  "group": "music",
+  "description": "Барабан стучит: бум-бум!",
+  "question": "Где барабан?",
+  "sound": "drum"
+ },
+ {
+  "id": "s-piano",
+  "name": "Пианино",
+  "accent": "Пиани́но",
+  "image": "1f3b9",
+  "group": "music",
+  "description": "На пианино нажимают клавиши.",
+  "question": "Где пианино?",
+  "sound": "piano"
+ },
+ {
+  "id": "s-guitar",
+  "name": "Гитара",
+  "accent": "Гита́ра",
+  "image": "1f3b8",
+  "group": "music",
+  "description": "У гитары есть струны.",
+  "question": "Где гитара?",
+  "sound": "guitar"
+ },
+ {
+  "id": "s-trumpet",
+  "name": "Труба",
+  "accent": "Труба́",
+  "image": "1f3ba",
+  "group": "music",
+  "description": "Труба громко поёт.",
+  "question": "Где труба?",
+  "sound": "trumpet"
+ },
+ {
+  "id": "s-bell",
+  "name": "Колокольчик",
+  "accent": "Колоко́льчик",
+  "image": "1f514",
+  "group": "music",
+  "description": "Колокольчик звенит: динь-динь!",
+  "question": "Где колокольчик?",
+  "sound": "bell"
+ },
+ {
+  "id": "s-flute",
+  "name": "Дудочка",
+  "accent": "Ду́дочка",
+  "image": "1fa88",
+  "group": "music",
+  "description": "В дудочку дуют.",
+  "question": "Где дудочка?",
+  "sound": "flute"
+ },
+ {
+  "id": "s-maracas",
+  "name": "Маракасы",
+  "accent": "Марака́сы",
+  "image": "1fa87",
+  "group": "music",
+  "description": "Маракасы шуршат и гремят.",
+  "question": "Где маракасы?",
+  "sound": "maracas"
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "id": "red",
+  "name": "Красный",
+  "accent": "Кра́сный",
+  "image": "r",
+  "group": "red",
+  "description": "Красный, как помидор.",
+  "hex": "#f03a3a",
+  "question": "Где красный цвет?"
+ },
+ {
+  "id": "orange",
+  "name": "Оранжевый",
+  "accent": "Ора́нжевый",
+  "image": "r",
+  "group": "orange",
+  "description": "Оранжевый, как апельсин.",
+  "hex": "#ff8a1f",
+  "question": "Где оранжевый цвет?"
+ },
+ {
+  "id": "yellow",
+  "name": "Жёлтый",
+  "accent": "Жёлтый",
+  "image": "r",
+  "group": "yellow",
+  "description": "Жёлтый, как солнышко.",
+  "hex": "#ffd21f",
+  "question": "Где жёлтый цвет?"
+ },
+ {
+  "id": "green",
+  "name": "Зелёный",
+  "accent": "Зелёный",
+  "image": "r",
+  "group": "green",
+  "description": "Зелёный, как травка.",
+  "hex": "#34b84a",
+  "question": "Где зелёный цвет?"
+ },
+ {
+  "id": "sky",
+  "name": "Голубой",
+  "accent": "Голубо́й",
+  "image": "r",
+  "group": "blue",
+  "description": "Голубой, как небо.",
+  "hex": "#62c8ff",
+  "question": "Где голубой цвет?"
+ },
+ {
+  "id": "blue",
+  "name": "Синий",
+  "accent": "Си́ний",
+  "image": "r",
+  "group": "blue",
+  "description": "Синий, как море.",
+  "hex": "#2456e6",
+  "question": "Где синий цвет?"
+ },
+ {
+  "id": "purple",
+  "name": "Фиолетовый",
+  "accent": "Фиоле́товый",
+  "image": "r",
+  "group": "purple",
+  "description": "Фиолетовый, как баклажан.",
+  "hex": "#8b3fe0",
+  "question": "Где фиолетовый цвет?"
+ },
+ {
+  "id": "pink",
+  "name": "Розовый",
+  "accent": "Ро́зовый",
+  "image": "r",
+  "group": "pink",
+  "description": "Розовый, как поросёнок.",
+  "hex": "#ff86bd",
+  "question": "Где розовый цвет?"
+ },
+ {
+  "id": "brown",
+  "name": "Коричневый",
+  "accent": "Кори́чневый",
+  "image": "r",
+  "group": "brown",
+  "description": "Коричневый, как мишка.",
+  "hex": "#8a5230",
+  "question": "Где коричневый цвет?"
+ },
+ {
+  "id": "black",
+  "name": "Чёрный",
+  "accent": "Чёрный",
+  "image": "r",
+  "group": "black",
+  "description": "Чёрный, как ночь.",
+  "hex": "#25252d",
+  "question": "Где чёрный цвет?"
+ },
+ {
+  "id": "white",
+  "name": "Белый",
+  "accent": "Бе́лый",
+  "image": "r",
+  "group": "white",
+  "description": "Белый, как снег.",
+  "hex": "#ffffff",
+  "question": "Где белый цвет?"
+ },
+ {
+  "id": "gray",
+  "name": "Серый",
+  "accent": "Се́рый",
+  "image": "r",
+  "group": "gray",
+  "description": "Серый, как слон.",
+  "hex": "#8d8d90",
+  "question": "Где серый цвет?"
+ },
+ {
+  "id": "beige",
+  "name": "Бежевый",
+  "accent": "Бе́жевый",
+  "image": "r",
+  "group": "beige",
+  "description": "Бежевый, как печенье.",
+  "hex": "#ecd0a4",
+  "question": "Где бежевый цвет?"
+ },
+ {
+  "id": "burgundy",
+  "name": "Бордовый",
+  "accent": "Бордо́вый",
+  "image": "r",
+  "group": "red",
+  "description": "Бордовый, как свёкла.",
+  "hex": "#8e1136",
+  "question": "Где бордовый цвет?"
+ },
+ {
+  "id": "turquoise",
+  "name": "Бирюзовый",
+  "accent": "Бирюзо́вый",
+  "image": "r",
+  "group": "blue",
+  "description": "Бирюзовый, как морская волна.",
+  "hex": "#1cc7bd",
+  "question": "Где бирюзовый цвет?"
+ },
+ {
+  "id": "lime",
+  "name": "Салатовый",
+  "accent": "Сала́товый",
+  "image": "r",
+  "group": "green",
+  "description": "Салатовый, как молодой листочек.",
+  "hex": "#a9e02f",
+  "question": "Где салатовый цвет?"
+ },
+ {
+  "id": "raspberry",
+  "name": "Малиновый",
+  "accent": "Мали́новый",
+  "image": "r",
+  "group": "pink",
+  "description": "Малиновый, как сладкая малина.",
+  "hex": "#e8246f",
+  "question": "Где малиновый цвет?"
+ },
+ {
+  "id": "gold",
+  "name": "Золотой",
+  "accent": "Золото́й",
+  "image": "r",
+  "group": "yellow",
+  "description": "Золотой, как корона.",
+  "hex": "#e8b52a",
+  "question": "Где золотой цвет?"
+ },
+ {
+  "id": "silver",
+  "name": "Серебряный",
+  "accent": "Сере́бряный",
+  "image": "r",
+  "group": "gray",
+  "description": "Серебряный, как ложка.",
+  "hex": "#c9d1dc",
+  "question": "Где серебряный цвет?"
+ },
+ {
+  "id": "lilac",
+  "name": "Сиреневый",
+  "accent": "Сире́невый",
+  "image": "r",
+  "group": "purple",
+  "description": "Сиреневый, как цветок сирени.",
+  "hex": "#c9a2f2",
+  "question": "Где сиреневый цвет?"
+ }
+]

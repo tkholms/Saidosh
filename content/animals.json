@@ -1,0 +1,276 @@
+[
+ {
+  "id": "dog",
+  "name": "Собака",
+  "accent": "Соба́ка",
+  "image": "1f415",
+  "group": "home",
+  "description": "Собака говорит: гав-гав!",
+  "question": "Где собака?",
+  "sound": "dog"
+ },
+ {
+  "id": "cat",
+  "name": "Кошка",
+  "accent": "Ко́шка",
+  "image": "1f408",
+  "group": "home",
+  "description": "Кошка говорит: мяу!",
+  "question": "Где кошка?",
+  "sound": "cat"
+ },
+ {
+  "id": "cow",
+  "name": "Корова",
+  "accent": "Коро́ва",
+  "image": "1f404",
+  "group": "home",
+  "description": "Корова говорит: му-у! Она даёт молоко.",
+  "question": "Где корова?",
+  "sound": "cow"
+ },
+ {
+  "id": "horse",
+  "name": "Лошадь",
+  "accent": "Ло́шадь",
+  "image": "1f40e",
+  "group": "home",
+  "description": "Лошадь говорит: иго-го!",
+  "question": "Где лошадь?",
+  "voiceSound": "Иго-го! Иго-го!"
+ },
+ {
+  "id": "sheep",
+  "name": "Овечка",
+  "accent": "Ове́чка",
+  "image": "1f411",
+  "group": "home",
+  "description": "Овечка говорит: бе-е!",
+  "question": "Где овечка?",
+  "sound": "sheep"
+ },
+ {
+  "id": "pig",
+  "name": "Свинка",
+  "accent": "Сви́нка",
+  "image": "1f416",
+  "group": "home",
+  "description": "Свинка говорит: хрю-хрю!",
+  "question": "Где свинка?",
+  "sound": "pig"
+ },
+ {
+  "id": "goat",
+  "name": "Козочка",
+  "accent": "Ко́зочка",
+  "image": "1f410",
+  "group": "home",
+  "description": "Козочка говорит: ме-е!",
+  "question": "Где козочка?"
+ },
+ {
+  "id": "rabbit",
+  "name": "Кролик",
+  "accent": "Кро́лик",
+  "image": "1f407",
+  "group": "home",
+  "description": "Кролик любит морковку.",
+  "question": "Где кролик?"
+ },
+ {
+  "id": "rooster",
+  "name": "Петушок",
+  "accent": "Петушо́к",
+  "image": "1f413",
+  "group": "home",
+  "description": "Петушок кричит: кукареку!",
+  "question": "Где петушок?",
+  "sound": "rooster"
+ },
+ {
+  "id": "hen",
+  "name": "Курица",
+  "accent": "Ку́рица",
+  "image": "1f414",
+  "group": "home",
+  "description": "Курица говорит: ко-ко-ко!",
+  "question": "Где курица?",
+  "sound": "hen"
+ },
+ {
+  "id": "duck",
+  "name": "Утка",
+  "accent": "У́тка",
+  "image": "1f986",
+  "group": "home",
+  "description": "Утка говорит: кря-кря!",
+  "question": "Где утка?",
+  "voiceSound": "Кря-кря! Кря-кря!"
+ },
+ {
+  "id": "elephant",
+  "name": "Слон",
+  "accent": "Слон",
+  "image": "1f418",
+  "group": "wild",
+  "description": "Слон большой. У него длинный хобот.",
+  "question": "Где слон?"
+ },
+ {
+  "id": "lion",
+  "name": "Лев",
+  "accent": "Лев",
+  "image": "1f981",
+  "group": "wild",
+  "description": "У льва пышная грива.",
+  "question": "Где лев?"
+ },
+ {
+  "id": "tiger",
+  "name": "Тигр",
+  "accent": "Тигр",
+  "image": "1f405",
+  "group": "wild",
+  "description": "Тигр полосатый.",
+  "question": "Где тигр?"
+ },
+ {
+  "id": "bear",
+  "name": "Медведь",
+  "accent": "Медве́дь",
+  "image": "1f43b",
+  "group": "wild",
+  "description": "Медведь любит мёд.",
+  "question": "Где медведь?"
+ },
+ {
+  "id": "wolf",
+  "name": "Волк",
+  "accent": "Волк",
+  "image": "1f43a",
+  "group": "wild",
+  "description": "Волк живёт в лесу.",
+  "question": "Где волк?"
+ },
+ {
+  "id": "fox",
+  "name": "Лиса",
+  "accent": "Лиса́",
+  "image": "1f98a",
+  "group": "wild",
+  "description": "У лисы рыжий пушистый хвост.",
+  "question": "Где лиса?"
+ },
+ {
+  "id": "monkey",
+  "name": "Обезьянка",
+  "accent": "Обезья́нка",
+  "image": "1f412",
+  "group": "wild",
+  "description": "Обезьянка любит бананы.",
+  "question": "Где обезьянка?"
+ },
+ {
+  "id": "giraffe",
+  "name": "Жираф",
+  "accent": "Жира́ф",
+  "image": "1f992",
+  "group": "wild",
+  "description": "У жирафа длинная шея.",
+  "question": "Где жираф?"
+ },
+ {
+  "id": "zebra",
+  "name": "Зебра",
+  "accent": "Зе́бра",
+  "image": "1f993",
+  "group": "wild",
+  "description": "Зебра вся в полосках.",
+  "question": "Где зебра?"
+ },
+ {
+  "id": "hedgehog",
+  "name": "Ёжик",
+  "accent": "Ёжик",
+  "image": "1f994",
+  "group": "wild",
+  "description": "Ёжик колючий.",
+  "question": "Где ёжик?"
+ },
+ {
+  "id": "frog",
+  "name": "Лягушка",
+  "accent": "Лягу́шка",
+  "image": "1f438",
+  "group": "wild",
+  "description": "Лягушка говорит: ква-ква!",
+  "question": "Где лягушка?",
+  "sound": "frog"
+ },
+ {
+  "id": "owl",
+  "name": "Сова",
+  "accent": "Сова́",
+  "image": "1f989",
+  "group": "wild",
+  "description": "Сова не спит ночью. Угу!",
+  "question": "Где сова?",
+  "sound": "owl"
+ },
+ {
+  "id": "turtle",
+  "name": "Черепаха",
+  "accent": "Черепа́ха",
+  "image": "1f422",
+  "group": "wild",
+  "description": "Черепаха ходит медленно.",
+  "question": "Где черепаха?"
+ },
+ {
+  "id": "mouse",
+  "name": "Мышка",
+  "accent": "Мы́шка",
+  "image": "1f401",
+  "group": "wild",
+  "description": "Мышка говорит: пи-пи-пи!",
+  "question": "Где мышка?",
+  "voiceSound": "Пи-пи-пи! Пи-пи-пи!"
+ },
+ {
+  "id": "squirrel",
+  "name": "Белка",
+  "accent": "Бе́лка",
+  "image": "1f43f-fe0f",
+  "group": "wild",
+  "description": "Белка любит орешки.",
+  "question": "Где белка?"
+ },
+ {
+  "id": "camel",
+  "name": "Верблюд",
+  "accent": "Верблю́д",
+  "image": "1f42a",
+  "group": "wild",
+  "description": "У верблюда на спине горб.",
+  "question": "Где верблюд?"
+ },
+ {
+  "id": "penguin",
+  "name": "Пингвин",
+  "accent": "Пингви́н",
+  "image": "1f427",
+  "group": "wild",
+  "description": "Пингвин живёт там, где холодно.",
+  "question": "Где пингвин?"
+ },
+ {
+  "id": "bee",
+  "name": "Пчела",
+  "accent": "Пчела́",
+  "image": "1f41d",
+  "group": "wild",
+  "description": "Пчела делает мёд. Жу-жу-жу!",
+  "question": "Где пчела?",
+  "sound": "bee"
+ }
+]

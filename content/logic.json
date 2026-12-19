@@ -1,0 +1,242 @@
+[
+ {
+  "id": "l-big",
+  "name": "Большой",
+  "accent": "Большо́й",
+  "image": "c:1f9f8*1",
+  "group": "size",
+  "description": "Большой мишка.",
+  "opposite": "l-small",
+  "question": "Где большой мишка?"
+ },
+ {
+  "id": "l-small",
+  "name": "Маленький",
+  "accent": "Ма́ленький",
+  "image": "c:1f9f8*.42",
+  "group": "size",
+  "description": "Маленький мишка.",
+  "opposite": "l-big",
+  "question": "Где маленький мишка?"
+ },
+ {
+  "id": "l-many",
+  "name": "Много",
+  "accent": "Мно́го",
+  "image": "c:many",
+  "group": "count",
+  "description": "Много яблок.",
+  "opposite": "l-few",
+  "question": "Где много яблок?"
+ },
+ {
+  "id": "l-few",
+  "name": "Мало",
+  "accent": "Ма́ло",
+  "image": "c:few",
+  "group": "count",
+  "description": "Мало яблок.",
+  "opposite": "l-many",
+  "question": "Где мало яблок?"
+ },
+ {
+  "id": "l-long",
+  "name": "Длинный",
+  "accent": "Дли́нный",
+  "image": "r",
+  "group": "length",
+  "description": "Длинная гусеница.",
+  "opposite": "l-short",
+  "question": "Где длинная гусеница?"
+ },
+ {
+  "id": "l-short",
+  "name": "Короткий",
+  "accent": "Коро́ткий",
+  "image": "r",
+  "group": "length",
+  "description": "Короткая гусеница.",
+  "opposite": "l-long",
+  "question": "Где короткая гусеница?"
+ },
+ {
+  "id": "l-tall",
+  "name": "Высокий",
+  "accent": "Высо́кий",
+  "image": "r",
+  "group": "height",
+  "description": "Высокая башня.",
+  "opposite": "l-low",
+  "question": "Где высокая башня?"
+ },
+ {
+  "id": "l-low",
+  "name": "Низкий",
+  "accent": "Ни́зкий",
+  "image": "r",
+  "group": "height",
+  "description": "Низкая башня.",
+  "opposite": "l-tall",
+  "question": "Где низкая башня?"
+ },
+ {
+  "id": "l-full",
+  "name": "Полный",
+  "accent": "По́лный",
+  "image": "r",
+  "group": "fill",
+  "description": "Полный стакан сока.",
+  "opposite": "l-empty",
+  "question": "Где полный стакан?"
+ },
+ {
+  "id": "l-empty",
+  "name": "Пустой",
+  "accent": "Пусто́й",
+  "image": "r",
+  "group": "fill",
+  "description": "Пустой стакан.",
+  "opposite": "l-full",
+  "question": "Где пустой стакан?"
+ },
+ {
+  "id": "l-day",
+  "name": "День",
+  "accent": "Де́нь",
+  "image": "1f31e",
+  "group": "time",
+  "description": "Днём светит солнышко.",
+  "opposite": "l-night",
+  "question": "Где день?"
+ },
+ {
+  "id": "l-night",
+  "name": "Ночь",
+  "accent": "Но́чь",
+  "image": "1f31c",
+  "group": "time",
+  "description": "Ночью светит луна.",
+  "opposite": "l-day",
+  "question": "Где ночь?"
+ },
+ {
+  "id": "l-hot",
+  "name": "Горячий",
+  "accent": "Горя́чий",
+  "image": "1f372",
+  "group": "temp",
+  "description": "Горячий суп. Осторожно!",
+  "opposite": "l-cold",
+  "question": "Где горячий суп?"
+ },
+ {
+  "id": "l-cold",
+  "name": "Холодный",
+  "accent": "Холо́дный",
+  "image": "1f9ca",
+  "group": "temp",
+  "description": "Холодный лёд.",
+  "opposite": "l-hot",
+  "question": "Где холодный лёд?"
+ },
+ {
+  "id": "l-open",
+  "name": "Открытый",
+  "accent": "Откры́тый",
+  "image": "1f513",
+  "group": "open",
+  "description": "Замок открыт.",
+  "opposite": "l-closed",
+  "question": "Где открытый замок?"
+ },
+ {
+  "id": "l-closed",
+  "name": "Закрытый",
+  "accent": "Закры́тый",
+  "image": "1f512",
+  "group": "open",
+  "description": "Замок закрыт.",
+  "opposite": "l-open",
+  "question": "Где закрытый замок?"
+ },
+ {
+  "id": "l-happy",
+  "name": "Весёлый",
+  "accent": "Весёлый",
+  "image": "1f604",
+  "group": "mood",
+  "description": "Он весело улыбается.",
+  "opposite": "l-sad",
+  "question": "Кто весёлый?"
+ },
+ {
+  "id": "l-sad",
+  "name": "Грустный",
+  "accent": "Гру́стный",
+  "image": "1f622",
+  "group": "mood",
+  "description": "Ему грустно. Давай его обнимем!",
+  "opposite": "l-happy",
+  "question": "Кто грустный?"
+ },
+ {
+  "id": "l-fast",
+  "name": "Быстрый",
+  "accent": "Бы́стрый",
+  "image": "1f40e",
+  "group": "speed",
+  "description": "Лошадка бежит быстро.",
+  "opposite": "l-slow",
+  "question": "Кто быстрый?"
+ },
+ {
+  "id": "l-slow",
+  "name": "Медленный",
+  "accent": "Ме́дленный",
+  "image": "1f40c",
+  "group": "speed",
+  "description": "Улитка ползёт медленно.",
+  "opposite": "l-fast",
+  "question": "Кто медленный?"
+ },
+ {
+  "id": "l-sweet",
+  "name": "Сладкий",
+  "accent": "Сла́дкий",
+  "image": "1f36c",
+  "group": "taste",
+  "description": "Конфета сладкая.",
+  "opposite": "l-sour",
+  "question": "Что сладкое?"
+ },
+ {
+  "id": "l-sour",
+  "name": "Кислый",
+  "accent": "Ки́слый",
+  "image": "1f34b",
+  "group": "taste",
+  "description": "Лимон кислый.",
+  "opposite": "l-sweet",
+  "question": "Что кислое?"
+ },
+ {
+  "id": "l-heavy",
+  "name": "Тяжёлый",
+  "accent": "Тяжёлый",
+  "image": "1faa8",
+  "group": "weight",
+  "description": "Камень тяжёлый.",
+  "opposite": "l-light",
+  "question": "Что тяжёлое?"
+ },
+ {
+  "id": "l-light",
+  "name": "Лёгкий",
+  "accent": "Лёгкий",
+  "image": "1fab6",
+  "group": "weight",
+  "description": "Пёрышко лёгкое.",
+  "opposite": "l-heavy",
+  "question": "Что лёгкое?"
+ }
+]
