@@ -1,0 +1,20 @@
+{
+  "name": "Саидош: игры для малышей",
+  "short_name": "Саидош",
+  "description": "Развивающие игры для малышей от полутора лет",
+  "lang": "ru",
+  "id": "saidosh",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#7fd3ff",
+  "theme_color": "#7fd3ff",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
