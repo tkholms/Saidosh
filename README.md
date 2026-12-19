@@ -25,7 +25,7 @@ Node.js 20.9 или новее. Service worker включается только
 | Папка | Что внутри |
 |---|---|
 | `content/` | Предметы по темам и фразы друзей (JSON) |
-| `public/assets/` | Картинки, фоны, звук (`audio/*.mp3` + `index.json`) |
+| `public/assets/` | Картинки, фоны, звук (`voice/*.mp3` + `index.json`) |
 | `src/characters/` | 3D-модели друзей и их движения |
 | `src/games/` | Правила (`rounds.ts`) и экраны игр |
 | `src/lib/` | Звук, сложность, память прогресса (IndexedDB) |
@@ -41,7 +41,7 @@ Node.js 20.9 или новее. Service worker включается только
 
 ```bash
 pip install numpy soundfile   # нужен также ffmpeg
-python scripts/audio/pack.py <папка с голосами> <папка с эффектами> public/assets/audio
+python scripts/audio/pack.py <папка с голосами> <папка с эффектами> public/assets/voice
 ```
 
 **Проверка игрой.** `CHROME=/путь/к/chrome node scripts/test-play.mjs play` проходит все игры, `offline` останавливает сервер и играет без сети, `shots` снимает экраны на восьми устройствах.

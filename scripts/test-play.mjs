@@ -101,8 +101,8 @@ if (mode === "offline" || mode === "all") {
     bad += await page.evaluate(() => [...document.images].filter((i) => i.complete && !i.naturalWidth).length); }
   await page.screenshot({ path: `${SHOTS}/offline.jpg` });
   // every voice pack must come from storage too
-  const audio = await page.evaluate(async () => { const ix = await (await fetch("assets/audio/index.json")).json(); let ok = 0, clips = 0, broken = []; const ac = new OfflineAudioContext(1, 32000, 32000);
-    for (const [k, v] of Object.entries(ix)) { const b = await (await fetch(`assets/audio/${k}.mp3`)).arrayBuffer(); ok++; for (const [name, [s, e]] of Object.entries(v)) { try { const d = await ac.decodeAudioData(b.slice(s, e)); if (d.duration < 0.12) broken.push(`${k}:${name}`); clips++; } catch { broken.push(`${k}:${name}`); } } } return { packs: ok, clips, broken }; });
+  const audio = await page.evaluate(async () => { const ix = await (await fetch("assets/voice/index.json")).json(); let ok = 0, clips = 0, broken = []; const ac = new OfflineAudioContext(1, 32000, 32000);
+    for (const [k, v] of Object.entries(ix)) { const b = await (await fetch(`assets/voice/${k}.mp3`)).arrayBuffer(); ok++; for (const [name, [s, e]] of Object.entries(v)) { try { const d = await ac.decodeAudioData(b.slice(s, e)); if (d.duration < 0.12) broken.push(`${k}:${name}`); clips++; } catch { broken.push(`${k}:${name}`); } } } return { packs: ok, clips, broken }; });
   console.log("offline: server stopped, cached files", n, "| live 3D mascot", !!live, "| broken images", bad, "| audio", JSON.stringify(audio));
   if (bad || audio.broken.length || !live) problems.push("offline check failed");
   await ctx.close();

@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 const root = path.resolve(import.meta.dirname, ".."), A = path.join(root, "public/assets");
-const ix = JSON.parse(fs.readFileSync(`${A}/audio/index.json`)), bad = [];
+const ix = JSON.parse(fs.readFileSync(`${A}/voice/index.json`)), bad = [];
 const read = (c) => JSON.parse(fs.readFileSync(`${root}/content/${c}.json`));
 const cats = ["colors", "fruits", "vegetables", "animals", "objects", "shapes", "numbers", "sounds", "logic"];
 const lines = read("voice-lines"), count = {};

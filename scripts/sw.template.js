@@ -2,6 +2,7 @@
 const CACHE = "saidosh-files";
 const CORE = __CORE__; // needed to open the app
 const FILES = __FILES__; // path -> content hash, everything the games use
+const SOUND = __SOUND__; // version of the recordings these files belong to
 const scope = self.registration.scope;
 const keyOf = (path) => `${scope}${path}?v=${FILES[path]}`;
 
@@ -63,9 +64,12 @@ self.addEventListener("fetch", (e) => {
   }
   if (!(path in FILES)) return;
   e.respondWith((async () => {
-    const cache = await caches.open(CACHE), hit = await cache.match(keyOf(path));
+    const cache = await caches.open(CACHE), hit = await cache.match(keyOf(path)), v = url.searchParams.get("v");
+    // a newer page asks for newer recordings than this worker knows: prefer the network
+    if (v && v !== SOUND) { try { const r = await fetch(e.request); if (r.ok) return r; } catch { /* offline */ } return hit ?? Response.error(); }
     if (hit) return hit;
-    const r = await fetch(e.request);
+    // "no-cache" re-checks with the server, so an outdated browser copy is never stored as the new file
+    const r = await fetch(url.href, { cache: "no-cache" });
     if (r.ok && r.status === 200) e.waitUntil(cache.put(keyOf(path), r.clone()));
     return r;
   })());

@@ -11,6 +11,8 @@ type Index = Record<string, Record<string, [start: number, end: number]>>;
 type Pack = { bytes: ArrayBuffer; clips: Record<string, [number, number]> };
 
 const PREFIX = new RegExp(`^(${CATEGORY_IDS.join("|")})/`);
+/** Changes with every new recording, so an updated app never plays an old sound from storage. */
+const V = process.env.NEXT_PUBLIC_SOUND_VERSION ? `?v=${process.env.NEXT_PUBLIC_SOUND_VERSION}` : "";
 const LEAD = 0.035; // silence that MP3 encoders put in front
 
 class AudioEngine {
@@ -68,8 +70,8 @@ class AudioEngine {
   private pack(name: string) {
     let p = this.packs.get(name);
     if (!p) {
-      this.index ??= fetch(asset("audio/index.json")).then((r) => r.json() as Promise<Index>);
-      p = Promise.all([this.index, fetch(asset(`audio/${name}.mp3`)).then((r) => { if (!r.ok) throw new Error(name); return r.arrayBuffer(); })]).then(([ix, bytes]) => ({ bytes, clips: ix[name] }));
+      this.index ??= fetch(asset(`voice/index.json${V}`)).then((r) => r.json() as Promise<Index>);
+      p = Promise.all([this.index, fetch(asset(`voice/${name}.mp3${V}`)).then((r) => { if (!r.ok) throw new Error(name); return r.arrayBuffer(); })]).then(([ix, bytes]) => ({ bytes, clips: ix[name] }));
       p.catch(() => this.packs.delete(name));
       this.packs.set(name, p);
     }
